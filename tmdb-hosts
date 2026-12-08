@@ -1,30 +1,30 @@
 # Tmdb Hosts Start
 # === TMDB ===
-3.170.103.59                api.themoviedb.org
-108.159.227.111             themoviedb.org
-18.160.200.103              tmdb.org
-3.167.163.38                files.tmdb.org
-13.32.205.89                api.tmdb.org
-108.159.227.111             www.themoviedb.org
-185.93.1.243                image.tmdb.org
-99.86.77.92                 auth.themoviedb.org
-143.244.60.196              images.tmdb.org
+18.238.132.31               tmdb.org
+18.161.156.62               api.tmdb.org
+18.161.156.50               api.themoviedb.org
+52.222.205.52               themoviedb.org
+52.222.205.108              files.tmdb.org
+169.150.249.163             image.tmdb.org
+169.150.249.167             images.tmdb.org
+52.222.205.52               www.themoviedb.org
+13.32.115.111               auth.themoviedb.org
 
 # === IMDB ===
-44.215.137.99               imdb.com
-3.168.36.161                www.imdb.com
-3.168.36.161                s.media-imdb.com
-3.168.36.161                secure.imdb.com
-98.82.155.134               origin-www.imdb.com
-23.195.81.107               ia.media-imdb.com
-3.168.36.161                www.imdb.to
-151.101.65.16               f.media-amazon.com
+98.82.158.179               imdb.com
 98.82.158.179               us.dd.imdb.com
-52.85.40.3                  imdb-video.media-imdb.com
+18.154.220.10               s.media-imdb.com
+18.154.220.10               secure.imdb.com
+13.32.232.227               www.imdb.com
+151.101.129.16              f.media-amazon.com
+52.84.217.43                imdb-video.media-imdb.com
+98.82.155.134               origin-www.imdb.com
+13.224.188.54               ia.media-imdb.com
+18.154.220.10               www.imdb.to
 
 # === THETVDB ===
-3.162.172.98                thetvdb.com
-13.226.54.77                artworks.thetvdb.com
-3.167.162.86                api.thetvdb.com
-# Update time: 2026-12-08T07:41:41+08:00
+13.225.70.80                thetvdb.com
+18.238.130.85               artworks.thetvdb.com
+13.32.82.98                 api.thetvdb.com
+# Update time: 2026-12-09T05:50:35+08:00
 # Tmdb Hosts End
