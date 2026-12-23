@@ -1,29 +1,30 @@
 # Tmdb Hosts Start
 # === TMDB ===
-3.171.38.80                 themoviedb.org
-13.227.65.62                api.tmdb.org
-18.160.10.4                 tmdb.org
-3.170.3.52                  auth.themoviedb.org
-3.171.38.80                 www.themoviedb.org
-185.93.1.251                image.tmdb.org
-3.170.42.68                 files.tmdb.org
-143.244.60.195              images.tmdb.org
-3.170.19.106                api.themoviedb.org
+13.227.65.50                api.tmdb.org
+3.170.42.125                files.tmdb.org
+18.160.10.85                tmdb.org
+3.171.38.13                 themoviedb.org
+3.170.19.104                api.themoviedb.org
+3.170.3.114                 auth.themoviedb.org
+3.171.38.90                 www.themoviedb.org
+195.181.163.202             image.tmdb.org
+152.233.22.99               images.tmdb.org
 
 # === IMDB ===
 98.82.155.134               imdb.com
-18.67.59.97                 www.imdb.com
 18.67.59.97                 s.media-imdb.com
-98.82.155.134               origin-www.imdb.com
-98.82.155.134               us.dd.imdb.com
-18.67.59.97                 www.imdb.to
-151.101.129.16              f.media-amazon.com
-13.249.28.135               ia.media-imdb.com
+18.67.59.97                 secure.imdb.com
+98.82.158.179               us.dd.imdb.com
+44.215.137.99               origin-www.imdb.com
+18.67.59.97                 www.imdb.com
+151.101.65.16               f.media-amazon.com
+151.101.129.16              ia.media-imdb.com
 13.249.30.110               imdb-video.media-imdb.com
+18.67.59.97                 www.imdb.to
 
 # === THETVDB ===
 3.171.75.86                 thetvdb.com
 3.170.35.80                 api.thetvdb.com
 13.226.210.61               artworks.thetvdb.com
-# Update time: 2026-12-23T10:01:07+08:00
+# Update time: 2026-12-24T01:06:48+08:00
 # Tmdb Hosts End
